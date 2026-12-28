@@ -13,19 +13,29 @@ You need [Git and Repo](https://source.android.com/setup/build/downloading) and 
 
 ```bash
 repo init -u https://github.com/SkylineUI-ROM/android_manifest.git -b skylineui-A17 --git-lfs
+```
+
+Do not add `--depth=1`. Some device trees read the Git history to know which patches are already applied.
+
+Device, kernel and vendor trees are not part of this manifest. Each phone has a local manifest that
+downloads them:
+
+| Phone | Codename | Local manifest |
+| :-- | :-- | :-- |
+| POCO F8 Ultra (Global) | `myron` | [myron.xml](https://github.com/davidferguss/android_device_xiaomi_myron/blob/skylineui-A17/manifest/myron.xml) |
+| Xiaomi 11T Pro | `vili` | [vili.xml](https://github.com/davidferguss/android_device_xiaomi_vili/blob/skylineui-A17/manifest/vili.xml) |
+
+Copy the one for your phone to `.repo/local_manifests` and download everything. For example, for `myron`:
+
+```bash
+mkdir -p .repo/local_manifests
+curl -fLo .repo/local_manifests/myron.xml https://raw.githubusercontent.com/davidferguss/android_device_xiaomi_myron/skylineui-A17/manifest/myron.xml
 repo sync -c --no-tags --no-clone-bundle
 ```
 
 ## Build
 
-Device, kernel and vendor trees are not part of this manifest. Add your device tree first, for
-example the one for the POCO F8 Ultra Global:
-
-```bash
-git clone -b skylineui-A17 https://github.com/davidferguss/android_device_xiaomi_myron device/xiaomi/myron
-```
-
-Read its README, because some devices need extra steps. Then build:
+Read the README of your device tree first. Then build:
 
 ```bash
 source build/envsetup.sh
