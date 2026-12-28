@@ -9,11 +9,11 @@
   <remove-project name="PixelOS-AOSP/android_vendor_custom" />
 
   <!-- SkylineUI -->
-  <project path="frameworks/av" name="siconemetal-alt/android_frameworks_av" groups="pdk,sysui-studio" remote="github" revision="refs/heads/skylineui-A17" />
-  <project path="frameworks/base" name="siconemetal-alt/android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" revision="refs/heads/skylineui-A17" />
-  <project path="packages/apps/Glimpse" name="siconemetal-alt/android_packages_apps_Glimpse" remote="github" revision="refs/heads/skylineui-A17" />
-  <project path="packages/apps/Launcher3" name="siconemetal-alt/android_packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="github" revision="refs/heads/skylineui-A17" />
-  <project path="packages/apps/Settings" name="siconemetal-alt/android_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="github" revision="refs/heads/skylineui-A17" />
-  <project path="packages/modules/Nfc" name="siconemetal-alt/android_packages_modules_Nfc" groups="pdk-cw-fs,pdk-fs" remote="github" revision="refs/heads/skylineui-A17" />
-  <project path="vendor/custom" name="siconemetal-alt/android_vendor_custom" remote="github" revision="refs/heads/skylineui-A17" />
+  <project path="frameworks/av" name="SkylineUI-ROM/android_frameworks_av" groups="pdk,sysui-studio" remote="github" revision="refs/heads/skylineui-A17" />
+  <project path="frameworks/base" name="SkylineUI-ROM/android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" revision="refs/heads/skylineui-A17" />
+  <project path="packages/apps/Glimpse" name="SkylineUI-ROM/android_packages_apps_Glimpse" remote="github" revision="refs/heads/skylineui-A17" />
+  <project path="packages/apps/Launcher3" name="SkylineUI-ROM/android_packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="github" revision="refs/heads/skylineui-A17" />
+  <project path="packages/apps/Settings" name="SkylineUI-ROM/android_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="github" revision="refs/heads/skylineui-A17" />
+  <project path="packages/modules/Nfc" name="SkylineUI-ROM/android_packages_modules_Nfc" groups="pdk-cw-fs,pdk-fs" remote="github" revision="refs/heads/skylineui-A17" />
+  <project path="vendor/custom" name="SkylineUI-ROM/android_vendor_custom" remote="github" revision="refs/heads/skylineui-A17" />
 </manifest>
