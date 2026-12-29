@@ -63,7 +63,7 @@ LineageOS and AOSP. The list is in [snippets/skylineui.xml](snippets/skylineui.x
 | `packages/apps/Settings` | PixelOS | SkylineUI Lab, PowerInsight and About phone pages |
 | `packages/apps/Launcher3` | AOSP | Skyline launcher |
 | `vendor/custom` | PixelOS | SkylineUI branding, boot animation, Skyline-Themes and widgets |
-| `packages/apps/Glimpse` | LineageOS | Default gallery, opens the Leica editor when present |
+| `packages/apps/Glimpse` | LineageOS | Optional gallery, opens the Leica editor when present |
 | `frameworks/av` | PixelOS | AC-3 and E-AC-3 in MKV, audio effect fixes |
 | `packages/modules/Nfc` | PixelOS | Optional feedback for tags no app handles |
 
