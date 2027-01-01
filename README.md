@@ -12,7 +12,7 @@ This repository tells `repo` which source code to download.
 You need [Git and Repo](https://source.android.com/setup/build/downloading) and [Git LFS](https://git-lfs.com).
 
 ```bash
-repo init -u https://github.com/SkylineUI-ROM/android_manifest.git -b skylineui-A17 --git-lfs
+repo init -u https://github.com/SkylineUI-ROM/manifest.git -b skylineui-A17 --git-lfs
 ```
 
 Do not add `--depth=1`. Some device trees read the Git history to know which patches are already applied.
